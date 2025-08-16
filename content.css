@@ -1,0 +1,104 @@
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: top;
+    justify-content: top;
+    height: 100vh;
+}
+.profile section {
+    text-align: center;
+    margin-bottom: 20px;
+}
+.simple {
+    font-size: 36px;
+    color: #39247a;
+    font-weight: bold;
+    text-align: center;
+}
+.description {
+    font-size: 18px;
+    color: #e6e1e1;
+    margin-top: 10px;
+    line-height: 1.6;
+    font-family: comic sans ms, cursive, sans-serif;
+}
+.ham{
+    background-color: #1d29b6; /* LinkedIn blue */
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+.ham:hover {
+    background-color: #3d6ea6; /* Darker shade on hover */
+}
+.download-btn {
+  padding: 15px 30px;
+  font-size: 30px;
+  background-color: #6d57dc;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  align-items: center;
+}
+
+.download-btn:hover {
+  background-color: #b1443e;
+}
+
+.skills-section {
+  flex: 1;
+  max-width: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  align-items: right;
+  justify-content: right;
+}
+
+.skill span {
+  font-size: 20px;
+  color: #333;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.progress-bar {
+  background-color: #eeeeee;
+  border-radius: 20px;
+  height: 25px;
+  overflow: hidden;
+}
+
+.progress {
+  height: 100%;
+  background-color: #420ab2;
+  color: white;
+  text-align: right;
+  padding-right: 10px;
+  line-height: 25px;
+  border-radius: 20px;
+  transition: width 0.5s;
+}
+
+/* Customize skill fill levels */
+.fill-js {
+  width: 10%;
+}
+
+.fill-html {
+  width: 80%;
+}
+
+.fill-css {
+  width: 75%;
+}
+
+.fill-ps {
+  width: 50%;
+}

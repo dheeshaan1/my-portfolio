@@ -1,0 +1,104 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background-image: linear-gradient(to right, #6737e0, rgb(53, 83, 184));
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+
+/* New main content wrapper */
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: right;
+  align-items: right;
+}
+
+/* Heading styling */
+.hell {
+  color: #FFFFFF;
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Center icons */
+.center-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+}
+
+/* LinkedIn icon */
+.social-icon i {
+  font-size: 30px;
+  color: white;
+  background-color: #0A66C2;
+  padding: 20px;
+  border-radius: 25px;
+  transition: background-color 0.3s;
+}
+.social-icon i:hover {
+  background-color: #000000;
+}
+
+/* Email icon */
+.social.email i {
+  font-size: 30px;
+  color: white;
+  background-color: #FF0000;
+  padding: 20px;
+  border-radius: 25px;
+  transition: background-color 0.3s;
+}
+.social.email i:hover {
+  background-color: #000000;
+}
+.contact{
+  display: flex;
+  justify-content: left;
+  align-items: left;
+  gap: 20px;
+  margin-top: 20px;
+  display: flex;
+  flex-direction: row;
+  color: bisque;
+
+}
+.only{
+  color: #0c1a49;
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  font-size: large;
+  word-spacing: 5px;
+  justify-content: left;
+  align-items: left;
+  text-align: left;
+  padding: 6px;
+  background-color: linear-gradient(to right, #ff7e5f, #feb47b);
+}
+.full{
+  color: #FFFFFF;
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  font-size: large;
+  word-spacing: 5px;
+  justify-content: left;
+  align-items: left;
+  text-align: left;
+  padding: 6px;
+  background-color: linear-gradient(to right, #ff7e5f, #feb47b);
+}
+.energy{
+  color: #FFFFFF;
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  font-size: large;
+  word-spacing: 5px;
+  justify-content: left;
+  align-items: left;
+  text-align: left;
+  padding: 6px;
+  background-color: linear-gradient(to right, #ff7e5f, #feb47b);
+}
+

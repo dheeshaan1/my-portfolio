@@ -1,0 +1,92 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+   background-image: linear-gradient(to right, #6737e0,rgb(53, 83, 184));
+    padding: 20px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between; /* Push content to ends */
+  align-items: center;            /* Vertically center */
+  padding: 15px 30px;
+  background-image: linear-gradient(to right, #7348df,rgb(47, 87, 219));
+  border-bottom: 1px #8d61c3;
+  border-radius: 10px;
+  box-shadow: 10px 4px 8px rgb(147, 121, 173);
+ 
+}
+
+.logo {
+  margin: 0;
+  font-size: 24px;
+  color: #e3e4ea;
+   font-family: Georgia, 'Times New Roman', Times, serif ;
+}
+
+.nav-links a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #ececfa;
+  font-weight: bold;
+}
+
+.nav-links a:hover {
+  color: #021e3d;
+}
+
+.hell{
+    color: #FFFFFF;
+    font-family:'Comic Sans MS', cursive, sans-serif;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 6px;
+}
+.bye{
+    color: #FFFFFF;
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    font-size: large;
+    word-spacing: 5px;
+    justify-content: left;
+    align-items: left;
+    text-align: left;
+    padding: 6px;
+    background-color:linear-gradient(to right, #ff7e5f, #feb47b);
+
+}
+.heaven {
+  display:flex;
+  justify-content: left;
+  align-items: left;
+  margin-top: 20px;
+  gap:20px;
+
+}
+
+
+.social-icon i{
+  display: inline-block;
+  font-size: 20px;
+  color: white;
+  background-color: #0A66C2; /* LinkedIn blue */
+  padding: 20px;
+  border-radius: 25px; /* rounded box */
+  text-decoration: none;
+  transition: background-color 0.3s;
+}
+.social-icon i:hover {
+  background-color: #000000; 
+}
+.social.email i {
+  font-size: 20px;
+  color: white;
+  background-color: #FF0000; /* Red for email */
+  padding: 18px;
+  border-radius: 25px; /* rounded box */
+  text-decoration: none;
+  transition: background-color 0.3s;
+}
+.social.email i:hover {
+  background-color: #000000; /* Change to black on hover */
+}
